@@ -14,7 +14,6 @@ public class Vehiculo implements ImpuestoAnual, Imprimible {
         this.precioVehiculo = precioVehiculo;
     }
 
-    // Pago base = precioVehiculo * TASA_BASE. Las hijas lo sobrescriben con su regla.
     @Override
     public float pagarImpuestoAnual(int anioActual) {
         return precioVehiculo * TASA_BASE;
