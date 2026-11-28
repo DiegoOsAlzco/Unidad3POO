@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
         int anioActual = 2025;
 
-        // ---------- Automóvil ----------
+        // ---------- Automovil ----------
         Automovil auto = new Automovil("AUTO123", "Toyota", "Corolla", 2024, 350000f, 4, "Gasolina");
         auto.imprimir();
         System.out.printf(Locale.US, "TASA_BASE: %.0f%%%n", ImpuestoAnual.TASA_BASE * 100);
@@ -12,7 +12,7 @@ public class Main {
         System.out.printf(Locale.US, "Impuesto anual: $%,.2f%n", auto.pagarImpuestoAnual(anioActual));
         System.out.println();
 
-        // ---------- Camión con conductor ----------
+        // ---------- Camion con conductor ----------
         Conductor conductor = new Conductor("LIC789", "Juan Perez", "Calle Ficticia 123, CDMX", "55-1234-5678", 2);
         Camion camion = new Camion("CAM456", "Volvo", "FH16", 2022, 950000f, 12, 2, conductor);
         camion.imprimir();

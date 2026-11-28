@@ -11,20 +11,18 @@ public class CotizacionDb implements dbMetodos {
     private ResultSet registro;
     private String consulta;
 
-    // constructor
     public CotizacionDb() {
         this.MYSQLDRIVE = "com.mysql.cj.jdbc.Driver";
-        // CAMBIA user y password por los de tu MySQL
+
         this.SQLURLDB = "jdbc:mysql://localhost:3306/sistemas?user=root&password=1234"
                 + "&useSSL=false&allowPublicKeyRetrieval=true";
     }
 
-    // implementar los metodos de la interface dbMetodos
     @Override
     public boolean abrir() {
         boolean exito = false;
         try {
-            // abrir la base de datos
+
             this.conexion = DriverManager.getConnection(SQLURLDB);
             exito = true;
         } catch (SQLException e) {

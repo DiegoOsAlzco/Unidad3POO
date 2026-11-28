@@ -6,7 +6,6 @@ import javax.swing.JMenuBar;
 import javax.swing.JMenuItem;
 import javax.swing.SwingUtilities;
 
-// Ventana principal con el menu. Si tu proyecto ya tiene una, solo copia el item "Cotización".
 public class frmPrincipal extends JFrame {
 
     private JMenuBar barraMenu;
